@@ -63,7 +63,35 @@ Window > Kanikama
 からKanikamaウィンドウを開きます。
 KanikamaSceneDescriptorオブジェクトを選択して、Bakeボタンを押すことでベイクが実行されます。
 
+ベイクが完了すると、
+Sceneの`.unity`ファイル保存されているディレクトリに`{Scene名}_Kanikama`というフォルダが生成されます。
+
 
 # 6. 合成オブジェクトの設定
+
+
+## KanikamaCompositorを配置する
+パス：Assets/Kanikama/Prefabs/KanikamaCompositor.prefab
+
+このオブジェクトはSceneの内のライト、発光マテリアル、モニターなどの状態を見て動的にライトマップを合成します。
+Sceneにひとつだけ配置されることが想定されています。
+
+|Property|説明|
+|----|----|
+|Materials| ベイクにより生成された合成マテリアルをセットします。`KL-mat-comp-{数字}`という名前のマテリアルを全てセットしてください。|
+|Lights|KanikamaSceneDescriptorのLights設定したライトと同じものを同じ順番で設定します。|
+|EmissiveRenderers|KanikamaSceneDescriptorのEmissiveRenderersと同じものを同じ順番で設定します。|
+|CaptureSamplers|KanikamaSceneDescriptorのMonitorSetupsに対応するCaptureSamplerを同じ順番で設定します。|
+|Is Ambient Enable|KanikamaSceneDescriptorと同じにします。|
+|Ambient Intensity|これはランタイムでいじるパラメータなので何でもいいです。|
+
+
+
+## 7. ランタイムでの動作方法
+
+- ライトはライトの色と明るさをアニメーションやUdonから調整してください。
+- 発光マテリアルは、`_EmissiveColor`パラメータを変更するとKanikamaも更新されます。
+- モニターは勝手に更新されます。
+- 環境光は、KanikamaCompositorのAmbientIntensityを変更してください。
 
 
