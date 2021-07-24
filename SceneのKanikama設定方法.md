@@ -6,6 +6,10 @@
 Sceneにひとつだけ配置してください。
 `EditorOnly`タグがついているためビルドには含まれません。
 
+Reflection関係のエラーが出る場合、
+`Assets/Kanikama/Scripts/Udon/`ディレクトリに入っているUdonアセットを一つ選択して、
+Udonプログラムを**Compile All UdonSharp Programs**ボタンを押すと治るかもです。
+
 
 # ライトの設定
 
