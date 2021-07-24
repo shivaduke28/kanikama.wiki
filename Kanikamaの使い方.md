@@ -4,9 +4,9 @@
 
 Unityプロジェクトに以下の順番でUnityPackageをインポートしてください。
 
-1. VRC SDK3
-2. UdonSharp
-3. Kanikama
+1. [VRC SDK3](https://vrchat.com/home/download)
+2. [UdonSharp](https://github.com/MerlinVR/UdonSharp)
+3. [Kanikama](https://github.com/shivaduke28/kanikama/releases)
 
 
 # 2. Unityプロジェクトの設定
