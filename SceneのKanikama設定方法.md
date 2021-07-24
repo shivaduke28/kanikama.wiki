@@ -1,4 +1,4 @@
-## KanikamaSceneDescriptorを配置する
+# KanikamaSceneDescriptorを配置する
 
 パス：`Assets/Kanikama/Prefabs/KanikamaSceneDescriptor.prefab`
 
@@ -7,14 +7,14 @@ Sceneにひとつだけ配置してください。
 `EditorOnly`タグがついているためビルドには含まれません。
 
 
-## ライトの設定
+# ライトの設定
 
 ランタイムでGIへの影響を変更したいライトオブジェクトがある場合は、
 KanikamaSceneDescriptorオブジェクトのインスペクターから**Lights**プロパティに登録します。
 
 指定したライトは**Mixed**モードまたは**Baked**モードである必要があります。
 
-## 発光マテリアルの設定
+# 発光マテリアルの設定
 
 ランタイムでGIへの影響を変更したい発光マテリアルを使うオブジェクト（＝レンダラー）がある場合は、
 KanikamaSceneDescriptorのインスペクターから**Emissive Renderers**プロパティに登録します。
@@ -32,11 +32,11 @@ KanikamaSceneDescriptorのインスペクターから**Emissive Renderers**プ�
 ※イケてない仕様なのでもう少し柔軟に使えるように改善する予定です。
 
 
-## モニターの設定
+# モニターの設定
 
 TopazChatなどのモニターをGIに影響させたい場合は、以下の手順で行います。
 
-### KanikamaMonitor.prefabをSceneに配置する
+## KanikamaMonitor.prefabをSceneに配置する
 
 パス：`Assets/Kanikama/Prefabs/KanikamaMonitor.prefab` 
 
@@ -96,12 +96,7 @@ PartitionTypeには、MonitorSetupで指定した分割と同じ値を`int`で�
 
 
 
-## 環境光（Ambient Light）の設定
+# 環境光（Ambient Light）の設定
 
 ランタイムで環境光のGIへの影響を変更したい場合は、
 KanikamaSceneDescriptorオブジェクトのインスペクターから**Is Ambient Enable**プロパティにチェックを入れます。
-
-
-
-
-
