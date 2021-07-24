@@ -67,7 +67,7 @@ KanikamaSceneDescriptorオブジェクトを選択して、Bakeボタンを押�
 Sceneの`.unity`ファイル保存されているディレクトリに`{Scene名}_Kanikama`というフォルダが生成されます。
 
 
-# 6. 合成オブジェクトの設定
+# 6. KanikamaCompositorの設定
 
 
 ## KanikamaCompositorを配置する
@@ -85,9 +85,27 @@ Sceneにひとつだけ配置されることが想定されています。
 |Is Ambient Enable|KanikamaSceneDescriptorと同じにします。|
 |Ambient Intensity|これはランタイムでいじるパラメータなので何でもいいです。|
 
+## 7. Receiverの設定
+
+パス：`Assets/Kanikama/Shaders/Standard/Kanikama_Standard.shader`
+
+カニカマでベイクしたライトマップを受け取るには、カニカマに対応したシェーダーを使う必要があります。
+本パッケージにはUntyの提供するStandardシェーダーを拡張した`Kanikama/Standard`シェーダーが含まれています。
 
 
-## 7. ランタイムでの動作方法
+## 8. KanikamaProviderの設定
+
+パス：`Assets/Kanikama/Profabs/KanikamaProvider.prefab` 
+
+KanikamaProviderは合成されたライトマップをReceiverに配るUdonスクリプトです。
+Sceneに１つだけ配置する想定です。
+
+|Property|説明|
+|----|----|
+|Kanikama Maps| 合成マテリアルの出力先のCustomRenderTextureをセットします。`KL-comp-{数字}.asset`という名前のCustomRenderTextureを全てセットしてください。|
+|Receivers|カニカマの影響を受けるレンダラーを全てセットしてください。|
+
+## 9. ランタイムでの動作方法
 
 - ライトはライトの色と明るさをアニメーションやUdonから調整してください。
 - 発光マテリアルは、`_EmissiveColor`パラメータを変更するとKanikamaも更新されます。
