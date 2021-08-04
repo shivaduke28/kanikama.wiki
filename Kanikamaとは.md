@@ -11,8 +11,8 @@ Kanikamaは事前に複数のライトマップをベイクしておきランタ
 
 ## ワークフロー
 
+[<img src="https://user-images.githubusercontent.com/45098240/128225774-7a67645b-bacf-4cca-91ff-f123177a9166.png" width="1331">](https://user-images.githubusercontent.com/45098240/128225774-7a67645b-bacf-4cca-91ff-f123177a9166.png)
 
-<img src="https://user-images.githubusercontent.com/45098240/128225774-7a67645b-bacf-4cca-91ff-f123177a9166.png" width="1331">
 
 
 ### ベイク処理（VRCとは独立したEditor拡張）
