@@ -2,7 +2,7 @@ KanikamaSceneDescriptorはSceneのKanikamaGIの設定を記述するのクラス
 
 - Sceneにひとつだけ配置してください。複数配置した場合、２つ目以降は動作しません。
 - Editorでのみ必要なので、GameObjectのタグを`EditorOnly`にしてください。
-
+- `Assets/Kanikama/Prefabs/KanikamaSceneDescriptor.prefab`にアタッチされています。
 
 |メンバ|型|説明|
 |-|-|-|
