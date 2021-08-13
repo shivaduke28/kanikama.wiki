@@ -23,8 +23,7 @@ KanikamaSceneDescriptorのインスペクターから**Emissive Renderers**プ�
 - `Color`型の`_EmissionColor`プロパティが定義されている。
 
 例えば、Unityに最初から入っているStandardシェーダーや、Kaniakma_Standardシェーダーが該当します。
-これらのシェーダーを使う場合、`_EmissionColor`を黒（`(0,0,0,1)`）にすると、`_EMISSIVE`キーワードが消えるので、
-少しだけ明るくしておいてください。
+これらのシェーダーを使う場合、`Emission`にチェックが入っていても`_EmissionColor`が黒（`(0,0,0,1)`）になっていると`_EMISSIVE`キーワードが消えるという仕様になっているので、`_EmissionColor`にチェックを入れてください。
 
 ※イケてない仕様なのでもう少し柔軟に使えるようにしたいと思っています。
 
