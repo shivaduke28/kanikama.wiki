@@ -1,4 +1,4 @@
-# 1. UnityPackageのインポート
+## 1. UnityPackageのインポート
 
 Unityプロジェクトに以下の順番でUnityPackageをインポートしてください。
 
@@ -7,7 +7,7 @@ Unityプロジェクトに以下の順番でUnityPackageをインポートして
 3. [KanikamaGI](https://github.com/shivaduke28/kanikama/releases)
 
 
-# 2. Project Settings
+## 2. Project Settings
 
 Unityエディターのメニューから
 ```
@@ -16,10 +16,7 @@ Edit > Project Settings > Player > Other Settings > Lightmap Encoding
 の項目を**High Quality**にしてください。
 (Middle Qualityだと現在動作しません。対応したい。）
 
-
-
-# 3.Lighting Settings
-
+## 3.Lighting Settings
 
 ```
 Window > Rendering > Light Settings
@@ -27,14 +24,14 @@ Window > Rendering > Light Settings
 からLighting Settingsウィンドウを表示します。
 
 
-## Realtime Lighting
+### Realtime Lighting
 **Realtime Global Illumination**のチェックを外します。（共存できるかも。要検証）
 
-## Mixed Lighting
+### Mixed Lighting
 
 **Baked Global Illumination** の項目にチェックを入れます。Lighting Modeはどれでもいいはず（多分）。
 
-## Lightmapping Settings
+### Lightmapping Settings
 
 
 **Lightmapper**を以下の目的に応じて選択します。
