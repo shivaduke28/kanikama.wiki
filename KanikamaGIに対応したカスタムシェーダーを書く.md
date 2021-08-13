@@ -4,7 +4,7 @@ KanikamaGIが提供するライトマップを使用するにはシェーダー�
 
 - シェーダーは`_Lightmap`という名前のTexture2D型のプロパティを持っている必要があります。
 - テクスチャは`KanikamaProvider`クラスによってMaterialPropertyBlockを経由して提供されるため、`PerRendererData`属性をつけることが推奨されます。
-- `_Lightmap`のuvは通常のライトマップと同様に`appdata.uv2`と一致します。
+- `_Lightmap`のuvは通常のライトマップと同じUVが使われます。
 
 
 ## Kanikama/Standardシェーダー
