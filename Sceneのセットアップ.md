@@ -4,6 +4,7 @@
 
 [KanikamaSceneDescriptor](https://github.com/shivaduke28/kanikama/wiki/Kanikama.EditorOnly.KanikamaSceneDescriptor)はKanikamaGIの設定を行うためのオブジェクトで、必ずSceneにひとつだけ配置してください。`EditorOnly`タグがついているためビルドには含まれません。
 
+![scene_descriptor](https://user-images.githubusercontent.com/45098240/129405432-32eaf734-446e-4528-85d6-c43c228f1d67.png)
 
 ## ライトの設定
 
