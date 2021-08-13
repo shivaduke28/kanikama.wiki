@@ -1,5 +1,5 @@
 ## KanikamaCompositorの配置
-パス：Assets/Kanikama/Prefabs/KanikamaCompositor.prefab
+パス：Assets/Kanikama/Prefabs/KanikamaManager.prefab
 
 このオブジェクトはSceneの内のライト、発光マテリアル、モニターなどの状態を見て動的にライトマップを合成します。
 Sceneにひとつだけ配置されることが想定されています。
@@ -23,8 +23,7 @@ Sceneにひとつだけ配置されることが想定されています。
 
 ## KanikamaProviderの設定
 
-パス：`Assets/Kanikama/Profabs/KanikamaProvider.prefab` 
-
+KanikamaManager.prefabにKanikamaCompositorと一緒にアタッチされているので、それを使います。
 KanikamaProviderは合成されたライトマップをReceiverに配るUdonスクリプトです。
 Sceneに１つだけ配置する想定です。
 
