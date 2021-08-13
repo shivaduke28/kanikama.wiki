@@ -9,12 +9,13 @@ Unityプロジェクトに以下の順番でUnityPackageをインポートして
 
 ## 2. Project Settings
 
-Unityエディターのメニューから
 ```
-Edit > Project Settings > Player > Other Settings > Lightmap Encoding 
+Edit > Project Settings > Player > Other Settings > Rendering
 ```
-の項目を**High Quality**にしてください。
-(Middle Qualityだと現在動作しません。対応したい。）
+の欄で以下の設定を確認してください。
+
+- Color Space: **Linear**にしてください。
+- Lightmap Encoding : **High Quality**にしてください。(Middle Qualityだと現在動作しません。対応したい。）
 
 ## 3.Lighting Settings
 
