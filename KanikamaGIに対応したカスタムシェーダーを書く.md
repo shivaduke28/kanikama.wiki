@@ -12,9 +12,8 @@ KanikamaGIが提供するライトマップを使用するにはシェーダー�
 `Kanikama/Standard`シェーダーはUnityのStandardシェーダーにKanikamaGIが提供するライトマップを参照する機能を付け加えたシェーダーです。
 - Standardシェーダーのすべての機能を含んでいるため、KanikamaGIでない静的なGI、リアルタイムライティング、リフレクションプローブとKanikamaを併用することが可能です。
 
----
 
-### 詳しい人向けのコメント
+## 細かいコメント
 
 KanikamaGIは現状、ライトマップのDirectionalモードに対応していません。Directionalマップの中身はベイク時の主方向のようなもののはず（ref: https://forum.unity.com/threads/lighting-in-unity-gdc2015-talk.319188/ ）ですが、厳密な計算式やランタイムでのそれらの良い合成方法がわからなかったからです。
 
