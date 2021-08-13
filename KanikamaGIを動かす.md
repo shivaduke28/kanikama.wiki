@@ -39,4 +39,5 @@ Sceneに１つだけ配置する想定です。
 - モニターは勝手に更新されます。
 - 環境光は、KanikamaCompositorのAmbientIntensityを変更してください。
 
-
+KanikamaCompositorが集めてきた色情報はインスペクターのcolorsプロパティから確認することができます（変更はできません）
+[![CompositeGIF](https://i.gyazo.com/a1d52b6ce2b92b5afeda4748434fb528.gif)](https://gyazo.com/a1d52b6ce2b92b5afeda4748434fb528)
