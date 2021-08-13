@@ -29,7 +29,7 @@ Sceneに１つだけ配置する想定です。
 
 |Property|説明|
 |----|----|
-|Kanikama Maps| 合成マテリアルの出力先のCustomRenderTextureをセットします。`KL-comp-{数字}.asset`という名前のCustomRenderTextureを全てセットしてください。|
+|Kanikama Maps| 合成マテリアルの出力先のCustomRenderTextureをセットします。`KanikamaMap_{数字}.asset`という名前のCustomRenderTextureを全てセットしてください。|
 |Receivers|カニカマの影響を受けるレンダラーを全てセットしてください。|
 
 ## ランタイムでの動作方法
