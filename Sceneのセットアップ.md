@@ -28,6 +28,9 @@ KanikamaSceneDescriptorのインスペクターから**Emissive Renderers**プ�
 
 ※イケてない仕様なのでもう少し柔軟に使えるようにしたいと思っています。
 
+## モニター
+[モニターの設定](https://github.com/shivaduke28/kanikama/wiki/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%81%AE%E8%A8%AD%E5%AE%9A)
+
 ## 環境光（Ambient Light）の設定
 
 ランタイムで環境光のGIへの影響を変更したい場合は、
