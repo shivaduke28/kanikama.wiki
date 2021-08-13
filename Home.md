@@ -3,7 +3,7 @@ Welcome to the KanikamaGI wiki!
 ### 使い方
 
 * [KanikamaGIのしくみ](https://github.com/shivaduke28/kanikama/wiki/KanikamaGI%E3%81%AE%E3%81%97%E3%81%8F%E3%81%BF)
-* [導入](https://github.com/shivaduke28/kanikama/wiki/KanikamaGI%E3%82%92%E4%BD%BF%E3%81%86%E3%81%9F%E3%82%81%E3%81%AE%E6%BA%96%E5%82%99)
+* [導入](https://github.com/shivaduke28/kanikama/wiki/KanikamaGI%E3%81%AE%E5%B0%8E%E5%85%A5%E3%81%A8%E5%88%9D%E5%9B%9E%E3%81%AE%E6%BA%96%E5%82%99)
 * [Sceneのセットアップ](https://github.com/shivaduke28/kanikama/wiki/Scene%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 * [ベイク](https://github.com/shivaduke28/kanikama/wiki/KanikamaGI%E3%81%AE%E3%83%99%E3%82%A4%E3%82%AF)
 * [動かす](https://github.com/shivaduke28/kanikama/wiki/KanikamaGI%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99)
