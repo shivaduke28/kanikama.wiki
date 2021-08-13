@@ -1,14 +1,8 @@
 # KanikamaSceneDescriptorを配置する
 
-パス：`Assets/Kanikama/Prefabs/KanikamaSceneDescriptor.prefab`
+`Assets/Kanikama/Prefabs/KanikamaSceneDescriptor.prefab`をSceneに配置してください。
 
-このオブジェクトはSceneのカニカマの設定をするためのオブジェクトであり、
-Sceneにひとつだけ配置してください。
-`EditorOnly`タグがついているためビルドには含まれません。
-
-Reflection関係のエラーが出る場合、
-`Assets/Kanikama/Scripts/Udon/`ディレクトリに入っているUdonアセットを一つ選択して、
-Udonプログラムを**Compile All UdonSharp Programs**ボタンを押すと治るかもです。
+[KanikamaSceneDescriptor](https://github.com/shivaduke28/kanikama/wiki/Kanikama.EditorOnly.KanikamaSceneDescriptor)はKanikamaGIの設定を行うためのオブジェクトで、必ずSceneにひとつだけ配置してください。`EditorOnly`タグがついているためビルドには含まれません。
 
 
 # ライトの設定
