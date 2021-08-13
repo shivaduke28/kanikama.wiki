@@ -1,5 +1,3 @@
-Welcome to the KanikamaGI wiki!
-
 ### 使い方
 
 * [KanikamaGIのしくみ](https://github.com/shivaduke28/kanikama/wiki/KanikamaGI%E3%81%AE%E3%81%97%E3%81%8F%E3%81%BF)
