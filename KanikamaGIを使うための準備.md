@@ -4,11 +4,10 @@ Unityプロジェクトに以下の順番でUnityPackageをインポートして
 
 1. [VRC SDK3](https://vrchat.com/home/download)
 2. [UdonSharp](https://github.com/MerlinVR/UdonSharp)
-3. [Kanikama](https://github.com/shivaduke28/kanikama/releases)
+3. [KanikamaGI](https://github.com/shivaduke28/kanikama/releases)
 
 
-# 2. Unityプロジェクトの設定
-
+# 2. Project Settings
 
 Unityエディターのメニューから
 ```
@@ -19,7 +18,7 @@ Edit > Project Settings > Player > Other Settings > Lightmap Encoding
 
 
 
-# 3.Lighting Settingsの設定
+# 3.Lighting Settings
 
 
 ```
