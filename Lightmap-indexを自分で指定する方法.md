@@ -2,7 +2,7 @@
 
 部屋ごとにSceneを用意してそれぞれベイクして、各シーンを配置したシーンをメインのシーンとして使う、みたいなのが一番スマートなように思う。
 
-
+---
 
 ### Lightmap Parameters
 Lightmap ParametersのBake Tagというのでグルーピングができる。
