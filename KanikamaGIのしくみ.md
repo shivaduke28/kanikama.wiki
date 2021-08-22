@@ -1,26 +1,35 @@
+## 概要
+
+シーンのGIに寄与する光源が複数ある場合、すべてが点灯した状態でベイクしたライトマップの値は、各光源が個別に点灯している状態でベイクしたライトマップの値の和として計算することができます。
+
+
+
+もっというと、各光源の色を白、明るさを1の状態でベイクしておけば、光源の色が変わった場合にもそれらをかけてから足すことで、
+係数とする線形和を取ることで、
+
+
+
+が変わったときのライトマップの色は、個別にベイクしたライトマップに現在の色と明るさを掛けたものの和として計算できます。
+
+
+
 
 ## それっぽい図
 
-[<img src="https://user-images.githubusercontent.com/45098240/128225774-7a67645b-bacf-4cca-91ff-f123177a9166.png" width="1331">](https://user-images.githubusercontent.com/45098240/128225774-7a67645b-bacf-4cca-91ff-f123177a9166.png)
-
+![kanikama-flow](https://user-images.githubusercontent.com/45098240/130351732-eadb38b2-0157-4f19-9ffd-d518feb3ad52.png)
 
 
 ### ベイク処理
 
 ベイク処理はVRChatとは独立したEditor拡張になっています。
 
-1. 光源ごとにライトマップをベイクします。
-2. ベイクしたライトマップをTexture2DArrayにまとめます。
-3. ライトマップ合成用のアセットとして、CustomRenderTextureとマテリアルを生成し、Texture2DArrayをセットします。
+各光源に対してそれだけが点灯している状態でライトマップをベイクします。このとき、ライトの明るさは１、色は白にします。
+ベイクしたライトマップをTexture2DArrayにまとめます。
 
-### ランタイム（Udonで実装）
+### ランタイム
 
-#### Scene開始時
-1. Sceneの開始時にUdonスクリプトの**KanikamaProvider**がCustomRenderTextureをGIの影響を受けたい対象（Receiver）に配ります。
-
-
-#### 毎フレーム
-1. Udonの**KanikamaCompositor**が`Update`メソッドで光源を取得してCompositMaterialに渡します。
-2. CompositeMaterialは毎フレーム渡された光量を元にTexture2DArrayを合成してCustomRenderTextureを更新します。
-3. 各シェーダーがCustomRenderTextureをライトマップとして使用してSceneがレンダリングされます。
+アニメーションやUdonなどで光源の色を変更します。
+変更された各光源の色はUdonスクリプトのKanikamaColorCollectorが毎フレーム収集します。
+収集した色情報はProiverクラスが各レンダラーのシェーダーに送ります。
+各シェーダーたちは事前に渡されていたTex2DArrayと色情報を使って、ライトマップを動的に合成します。
 
