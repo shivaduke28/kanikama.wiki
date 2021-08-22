@@ -27,3 +27,23 @@ Rendererにこれらのアセットをセットすると、それがグループ
 ![image](https://user-images.githubusercontent.com/45098240/130355272-99aa2059-c09c-4568-b7ef-aad70325fe52.png)
 ![image](https://user-images.githubusercontent.com/45098240/130355281-cb12fe6d-17d4-4001-bbbd-74a9f9a5e1c4.png)
 
+### ベイク後
+
+例えばLightmapGroup0でのみカニカマを使いたい場合は、LightmapGroup0に登録されているRendererのLightmap Indexをまず把握する。
+
+![image](https://user-images.githubusercontent.com/45098240/130355733-d600c534-a8fb-4884-b574-2ff212d6e33a.png)
+
+今回はlightmapIndexは1（Bake Tagで指定した値とは関係ないっぽい）
+ベイクで生成されたアセットはこんな感じになっているはず（Compositeモードによってマテリアルが生成されてたりもします）で、
+今回は`KanikamaTexArray_1`と`KanikamaDirTexArray_1`だけを使う。
+![image](https://user-images.githubusercontent.com/45098240/130355773-81855bb7-5e7e-4828-a7f3-8e9cb468ffd5.png)
+
+
+
+### Providerの設定
+Receiverには、LightmapGroup0にしたレンダラーだけをセットし、
+アセットの使わないところはnullにすることで、シーンに不要なライトマップを含まなくてよくなる。
+![image](https://user-images.githubusercontent.com/45098240/130355869-66632679-1135-4757-9eee-520766659f29.png)
+
+
+
