@@ -36,6 +36,7 @@ Rendererにこれらのアセットをセットすると、それがグループ
 今回はlightmapIndexは1（Bake Tagで指定した値とは関係ないっぽい）
 ベイクで生成されたアセットはこんな感じになっているはず（Compositeモードによってマテリアルが生成されてたりもします）で、
 今回は`KanikamaTexArray_1`と`KanikamaDirTexArray_1`だけを使う。
+
 ![image](https://user-images.githubusercontent.com/45098240/130355773-81855bb7-5e7e-4828-a7f3-8e9cb468ffd5.png)
 
 
