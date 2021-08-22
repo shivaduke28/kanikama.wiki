@@ -1,3 +1,9 @@
+### Sceneを小分けする（要検証）
+
+部屋ごとにSceneを用意してそれぞれベイクして、各シーンを配置したシーンをメインのシーンとして使う、みたいなのが一番スマートなように思う。
+
+
+
 ### Lightmap Parameters
 Lightmap ParametersのBake Tagというのでグルーピングができる。
 https://docs.unity.cn/ja/2021.1/Manual/class-LightmapParameters.html
