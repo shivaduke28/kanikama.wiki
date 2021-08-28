@@ -8,8 +8,12 @@ UnityのディレクショナルモードをKanikamaGIに対しても使用す�
 - 通常のライトマップに加えてDirectionalマップが必要になるため、シーンの容量が増加します。
 - DirectionalモードはRenderTextureやCustomRenderTextureを使った合成と併用できません。
 
-[![Image from Gyazo](https://i.gyazo.com/694d3d9f1914ed42c20bbe76c9e362a0.png)](https://gyazo.com/694d3d9f1914ed42c20bbe76c9e362a0)
+
+Directionalモードオフ
 [![Image from Gyazo](https://i.gyazo.com/358c2be647cfd77c74da7867f6b0a6a5.png)](https://gyazo.com/358c2be647cfd77c74da7867f6b0a6a5)
+
+Directionalモードオン
+[![Image from Gyazo](https://i.gyazo.com/694d3d9f1914ed42c20bbe76c9e362a0.png)](https://gyazo.com/694d3d9f1914ed42c20bbe76c9e362a0)
 
 ## 手順
 
