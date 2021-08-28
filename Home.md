@@ -1,3 +1,13 @@
+### はじめに
+
+Untiyでランタイムでライトの色をGI込みで変更したい場合、Unityの標準機能であるRealtimeGIを使うことができます。
+RealtimeGIについては以下のリンクを参照してください。
+
+- [Enlighten (非推奨) を使用したリアルタイムのグローバルイルミネーション - Unity マニュアル](https://docs.unity3d.com/ja/2019.4/Manual/realtime-gi-using-enlighten.html)
+- [VRChatのワールドでRealTimeGIを扱う｜落雷｜pixivFANBOX](https://rakurai5.fanbox.cc/posts/1919059)
+
+KanikamaGIはRealtimeGIを使わずにGI（厳密にはライトマップのみ）を更新する仕組みを提供します。
+
 ### 使い方
 
 * [KanikamaGIのしくみ](https://github.com/shivaduke28/kanikama/wiki/KanikamaGI%E3%81%AE%E3%81%97%E3%81%8F%E3%81%BF)
