@@ -12,18 +12,3 @@
 * [Kanikama Utility Window](https://github.com/shivaduke28/kanikama/wiki/Kanikama-Utility-Window)
 * [KanikamaGIに対応したカスタムシェーダーを書く](https://github.com/shivaduke28/kanikama/wiki/KanikamaGI%E3%81%AB%E5%AF%BE%E5%BF%9C%E3%81%97%E3%81%9F%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%B7%E3%82%A7%E3%83%BC%E3%83%80%E3%83%BC%E3%82%92%E6%9B%B8%E3%81%8F)
 
----
-
-### Components
-
-Kanikama.EditorOnly
-
-- [KanikamaSceneDescriptor](https://github.com/shivaduke28/kanikama/wiki/Kanikama.EditorOnly.KanikamaSceneDescriptor)
-- [KanikamaMonitorSetup](https://github.com/shivaduke28/kanikama/wiki/Kanikama.EditorOnly.KanikamaMonitorSetup)
-
-
-Kanikama.Udon
-
-- KanikamaCompositor
-- KanikamaProvider
-- KanikamaColorSampler
