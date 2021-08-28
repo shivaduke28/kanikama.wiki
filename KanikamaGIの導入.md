@@ -34,7 +34,7 @@ Window > Rendering > Light Settings
 | ライトマッパー | 説明 |
 |----|----|
 | Progressive CPU | 精度が高いですが、時間がかかります。|
-| Progressive GPU |  速いですが正確ではないです。簡単な動作確認時にのみ使うことをお勧めします。|
+| Progressive GPU |  速いですがCPUよりも質が低いらしいです。動作確認時にはこちらを使うことで開発がスムーズに進みます。|
 | Enlighten | Progressive CPUと同様に精度が高いですが、時間がかかります。|
 
 その他細かいパラメータなどはいい感じに設定してください。
