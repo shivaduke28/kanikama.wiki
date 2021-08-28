@@ -2,7 +2,7 @@
 
 `Assets/Kanikama/Prefabs/KanikamaSceneDescriptor.prefab`をSceneに配置してください。
 
-[KanikamaSceneDescriptor](https://github.com/shivaduke28/kanikama/wiki/Kanikama.EditorOnly.KanikamaSceneDescriptor)はKanikamaGIの設定を行うためのオブジェクトで、必ずSceneにひとつだけ配置してください。`EditorOnly`タグがついているためビルドには含まれません。
+[KanikamaSceneDescriptor](https://github.com/shivaduke28/kanikama/wiki/Kanikama.EditorOnly.KanikamaSceneDescriptor)はKanikamaGIの設定を行うためのオブジェクトです。必ずSceneにひとつだけ配置してください。`EditorOnly`タグがついているためビルドには含まれません。
 
 ![scene_descriptor](https://user-images.githubusercontent.com/45098240/129405432-32eaf734-446e-4528-85d6-c43c228f1d67.png)
 
@@ -24,12 +24,19 @@ KanikamaSceneDescriptorのインスペクターから**Emissive Renderers**プ�
 - `Color`型の`_EmissionColor`プロパティが定義されている。
 
 例えば、Unityに最初から入っているStandardシェーダーや、Kaniakma_Standardシェーダーが該当します。
-これらのシェーダーを使う場合、`Emission`にチェックが入っていても`_EmissionColor`が黒（`(0,0,0,1)`）になっていると`_EMISSIVE`キーワードが消えるという仕様になっているので、`_EmissionColor`にチェックを入れてください。
+これらのシェーダーを使う場合は以下の点に注意してください。
+- `Emission`にチェックを入れる
+- `_EmissionColor`を黒（`(0,0,0,1)`）よりも明るい色にする
+- Global IlluminationはBakedにしてください。
 
-※イケてない仕様なのでもう少し柔軟に使えるようにしたいと思っています。
+[![Image from Gyazo](https://i.gyazo.com/c0b2e6c798b7fe10d2a155372d5f4630.png)](https://gyazo.com/c0b2e6c798b7fe10d2a155372d5f4630)
 
 ## モニター
+モニターのセットアップの方法は以下を参照してください。
 [モニターの設定](https://github.com/shivaduke28/kanikama/wiki/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%81%AE%E8%A8%AD%E5%AE%9A)
+
+セットアップが完了したら、KanikamaSceneDescriptorのMonitorSetupsプロパティにKanikamaMonitorSetupオブジェクトを登録してください。
+
 
 ## 環境光（Ambient Light）の設定
 
