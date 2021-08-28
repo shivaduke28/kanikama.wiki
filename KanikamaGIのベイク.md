@@ -23,15 +23,6 @@ tmp ディレクトリには光源ごとのライトマップが配置されて�
 tmpフォルダの中身はすべてTexture2DArrayにコピーされているため、ランタイムでは使用しません。
 削除しても問題ないですが、部分ベイク後のアセット生成時に再度使うため、基本的にはそのままにしておくとよいです。
 
-## Directional Mode
+### Asset Creation
 
-aaa
-
-
-## RenderTexture
-
-aaa
-
-## CustomRenderTexture
-
-bbb
+[合成モード](https://github.com/shivaduke28/kanikama/wiki/%E5%90%88%E6%88%90%E3%83%A2%E3%83%BC%E3%83%89)によって、生成する必要のあるアセットが異なります。
