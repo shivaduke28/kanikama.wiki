@@ -6,7 +6,7 @@ RealtimeGIについては以下のリンクを参照してください。
 - [Enlighten (非推奨) を使用したリアルタイムのグローバルイルミネーション - Unity マニュアル](https://docs.unity3d.com/ja/2019.4/Manual/realtime-gi-using-enlighten.html)
 - [VRChatのワールドでRealTimeGIを扱う｜落雷｜pixivFANBOX](https://rakurai5.fanbox.cc/posts/1919059)
 
-KanikamaGIはRealtimeGIを使わずにGI（厳密にはライトマップのみ）を更新する仕組みを提供します。RealtimeGIを触ったことがない場合は、KanikamaGIを使う前にまずRealtimeGIを使ってみることを強くお勧めします。
+KanikamaGIはRealtimeGIを使わずにGI（厳密にはライトマップのみ）を更新する仕組みを提供します。RealtimeGIを触ったことがない場合は、**KanikamaGIを使う前にまずRealtimeGIを使ってみることを強くお勧めします。**
 
 ### 使い方
 
