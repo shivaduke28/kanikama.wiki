@@ -44,3 +44,4 @@ Window > Rendering > Lighting Settings
 レシーバーのマテリアル設定で、KanikamaModeを`Directional`モードに変更します。
 
 [![Image from Gyazo](https://i.gyazo.com/b5aecd3a62c1152fd5b1ca20a8ad9776.png)](https://gyazo.com/b5aecd3a62c1152fd5b1ca20a8ad9776)
+
