@@ -9,7 +9,7 @@
 ## ライトの設定
 
 ランタイムでGIへの影響を変更したいライトオブジェクトがある場合は、
-KanikamaSceneDescriptorオブジェクトのインスペクターから**Lights**プロパティに登録します。
+KanikamaSceneDescriptorのインスペクターから**Lights**プロパティに登録します。
 
 指定したライトは**Mixed**モードまたは**Baked**モードである必要があります。
 
@@ -41,4 +41,4 @@ KanikamaSceneDescriptorのインスペクターから**Emissive Renderers**プ�
 ## 環境光（Ambient Light）の設定
 
 ランタイムで環境光のGIへの影響を変更したい場合は、
-KanikamaSceneDescriptorオブジェクトのインスペクターから**Is Ambient Enable**プロパティにチェックを入れます。
+KanikamaSceneDescriptorのインスペクターから**Is Ambient Enable**プロパティにチェックを入れます。
