@@ -16,7 +16,8 @@ KanikamaGIはRealtimeGIを使わずにGI（厳密にはライトマップのみ�
   * [モニターの設定](https://github.com/shivaduke28/kanikama/wiki/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%BC%E3%81%AE%E8%A8%AD%E5%AE%9A)
 * [KanikamaGIのベイク](https://github.com/shivaduke28/kanikama/wiki/KanikamaGI%E3%81%AE%E3%83%99%E3%82%A4%E3%82%AF)
 * [KanikamaGIを動かす](https://github.com/shivaduke28/kanikama/wiki/KanikamaGI%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99)
-
+* [合成モード](https://github.com/shivaduke28/kanikama/wiki/%E5%90%88%E6%88%90%E3%83%A2%E3%83%BC%E3%83%89)
+* [Directinalモード](https://github.com/shivaduke28/kanikama/wiki/Directional%E3%83%A2%E3%83%BC%E3%83%89)
 
 ### その他
 * [Kanikama Utility Window](https://github.com/shivaduke28/kanikama/wiki/Kanikama-Utility-Window)
