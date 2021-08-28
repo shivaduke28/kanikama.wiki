@@ -30,12 +30,14 @@ KanikamaGIはRealtimeGIを使わずにGI（厳密にはライトマップのみ�
 
 Kanikama.EditorOnly
 
-- [KanikamaSceneDescriptor](https://github.com/shivaduke28/kanikama/wiki/Kanikama.EditorOnly.KanikamaSceneDescriptor)
-- [KanikamaMonitorSetup](https://github.com/shivaduke28/kanikama/wiki/Kanikama.EditorOnly.KanikamaMonitorSetup)
+- KanikamaSceneDescriptor
+- KanikamaMonitorSetup
+- KanikamaMonitor
 
 
 Kanikama.Udon
 
-- KanikamaCompositor
-- KanikamaProvider
+- KanikamaMapProvider
+- KanikamaMapArrayProvider
+- KanikamaColorCollector
 - KanikamaColorSampler
