@@ -1,0 +1,4 @@
+[KanikamaRealtimeSceneLight](https://github.com/shivaduke28/kanikama/wiki/Udon.KanikamaRealtimeSceneLight) とほぼ同じですが、
+モニターの映像だけを反映させるポイントライトなどを想定して、色の収集先をモニターに付随するKanikamaColorSamplerクラスにしています。
+
+使用する場合は、KanikamaMapProvider か KanikamaMapArrayProvider と同じGameObjectにアタッチしてください。
