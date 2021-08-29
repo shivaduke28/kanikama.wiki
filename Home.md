@@ -41,3 +41,5 @@ Kanikama.Udon
 - KanikamaMapArrayProvider
 - KanikamaColorCollector
 - KanikamaColorSampler
+- [KanikamaRealtimeSceneLight](https://github.com/shivaduke28/kanikama/wiki/Udon.KanikamaRealtimeSceneLight)
+- [KanikamaRealtimeMonitorLight](https://github.com/shivaduke28/kanikama/wiki/Udon.KanikamaRealtimeMonitorLight)
