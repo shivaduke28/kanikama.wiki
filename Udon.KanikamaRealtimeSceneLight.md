@@ -1,1 +1,8 @@
-a
+シーンのカニカマのライトの色の平均を計算してリアルタイムライトを更新するスクリプトです。
+
+KanikamaMapProvider か KanikamaMapArrayProvider と同じGameObjectにアタッチしてください。
+
+モニター映像のライトへの反映が１F遅延するのを防ぐためにUpdateやLateUpdateではなく、OnPreRenderメソッドで更新処理を実行しています。
+そのため、GameObjectにCameraコンポーネントがアタッチされていないと動きません。
+
+使いにくい場合は、LateUpdateなどに書き換えるとよいです（モニターの映像は１F遅延します）
