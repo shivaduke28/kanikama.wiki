@@ -1,5 +1,9 @@
 シーンのカニカマのライトの色の平均を計算してリアルタイムライトを更新するスクリプトです。
 
+モニターの色（3x2分割）の平均の色でディレクショナルライトがシーンを照らしていて、動的なアバターやライトマップがベイクされていないスフィアがその影響を受けている画像です。
+[![Image from Gyazo](https://i.gyazo.com/5ce7f190efe08de036f7a722dd21a0f7.png)](https://gyazo.com/5ce7f190efe08de036f7a722dd21a0f7)
+
+
 KanikamaMapProvider か KanikamaMapArrayProvider と同じGameObjectにアタッチしてください。
 
 モニター映像のライトへの反映が１F遅延するのを防ぐためにUpdateやLateUpdateではなく、OnPreRenderメソッドで更新処理を実行しています。
