@@ -44,3 +44,8 @@ Kanikama.Udon
 - [KanikamaColorSampler](https://github.com/shivaduke28/kanikama/wiki/Udon.KanikamaColorSampler)
 - [KanikamaRealtimeSceneLight](https://github.com/shivaduke28/kanikama/wiki/Udon.KanikamaRealtimeSceneLight)
 - [KanikamaRealtimeMonitorLight](https://github.com/shivaduke28/kanikama/wiki/Udon.KanikamaRealtimeMonitorLight)
+
+
+Blogs
+- [VRChatでランタイムでライトマップを合成する仕組みを作った](https://shiva-duke.hatenablog.com/entry/2021/08/16/211937)
+- [VRChatでのカメラの描画順とイベント関数](https://shiva-duke.hatenablog.com/entry/2021/08/29/204203)
