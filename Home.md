@@ -37,7 +37,7 @@ Kanikama.EditorOnly
 
 Kanikama.Udon
 
-- KanikamaMapProvider
+- [KanikamaMapProvider](https://github.com/shivaduke28/kanikama/wiki/Udon.KanikamaMapProvider)
 - KanikamaMapArrayProvider
 - [KanikamaColorCollector](https://github.com/shivaduke28/kanikama/wiki/Udon.KanikamaColorCollector)
 - [KanikamaColorSampler](https://github.com/shivaduke28/kanikama/wiki/Udon.KanikamaColorSampler)
