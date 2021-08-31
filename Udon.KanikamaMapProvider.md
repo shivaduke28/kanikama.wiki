@@ -1,6 +1,11 @@
 ライトマップをレンダラーに配るクラスです。
 
-[合成モード](https://github.com/shivaduke28/kanikama/wiki/%E5%90%88%E6%88%90%E3%83%A2%E3%83%BC%E3%83%89) のうち、以下のいずれかを使用する場合に使います。
+```
+Kanikama/Prefabs/KanikamaMapProvider.prefab
+```
+
+
+以下のいずれかの[合成モード](https://github.com/shivaduke28/kanikama/wiki/%E5%90%88%E6%88%90%E3%83%A2%E3%83%BC%E3%83%89) を使用する場合にシーンに配置します。
 - RenderTexture
 - CustomRenderTexture
 
