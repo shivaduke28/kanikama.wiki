@@ -4,7 +4,7 @@
 - RenderTexture
 - CustomRenderTexture
 
-Texture2DArrayを使う場合は、代わりにKanikamaMapArrayProviderクラスを使用してください。
+テクスチャ配列を使用する場合は、代わりに[KanikamaMapArrayProvider](https://github.com/shivaduke28/kanikama/wiki/Udon.KanikamaMapArrayProvider)クラスを使用してください。
 
 本クラスはCameraと同じGameObjectにアタッチされている必要があります。
 このクラス自体にはCameraのレンダリング結果は不要なので、必要が無い場合はCameraの出力結果は1x1のRenderTextureにすることで負荷を最低限に抑えることができます。
