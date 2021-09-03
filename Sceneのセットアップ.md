@@ -20,7 +20,7 @@ KanikamaSceneDescriptorのインスペクターから**Emissive Renderers**プ�
 
 発光マテリアルは以下の条件を満たす必要があります。
 
-- `_EMISSIVE` シェーダーキーワードが定義されている。
+- `_EMISSION` シェーダーキーワードが定義されている。
 - `Color`型の`_EmissionColor`プロパティが定義されている。
 
 例えば、Unityに最初から入っているStandardシェーダーや、Kaniakma_Standardシェーダーが該当します。
@@ -30,6 +30,11 @@ KanikamaSceneDescriptorのインスペクターから**Emissive Renderers**プ�
 - Global IlluminationはBakedにしてください。
 
 [![Image from Gyazo](https://i.gyazo.com/c0b2e6c798b7fe10d2a155372d5f4630.png)](https://gyazo.com/c0b2e6c798b7fe10d2a155372d5f4630)
+
+自作シェーダーにキーワードを追加したい場合はプロパティに以下を追加します。
+```hlsl
+[Toggle(_EMISSION)] _Emission("Emission", Float) = 0
+```
 
 ## モニター
 モニターのセットアップの方法は以下を参照してください。
