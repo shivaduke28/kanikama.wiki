@@ -7,6 +7,8 @@
 |-|-|-|
 |Texture2D|readingTexture| 256x256のテクスチャをセットします。Cameraの出力をReadPixelsメソッドで読み込むために使用するため、これ自体をシーン内でレンダリングする必要がありません。複数のSamplerで共有してもいいかもしれないです。|
 |int | partitionType | モニターの分割の種類をしています。nxm分割する場合は`nm`にします。|
+|Camera| camera| キャプチャするカメラです。同じGameObjectについています。|
+|float | aspectRatio |モニターのアスペクト比（横/縦）|
 |float | intensity | 明るさ調整用のパラメータです。Udonなどからこれを変更することでGIの明るさを制御できます。|
 |Color[] | colors | サンプリング結果の色です。デバッグ用にシリアライズしていますがユーザーが変更することはできません。色空間はリニアです。|
 
